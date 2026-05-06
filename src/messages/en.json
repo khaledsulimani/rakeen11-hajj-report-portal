@@ -1,0 +1,198 @@
+{
+  "common": {
+    "appName": "Rakeen",
+    "appNameEn": "Rakeen",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "save": "Save",
+    "required": "Required",
+    "optional": "Optional",
+    "error": "An error occurred",
+    "tryAgain": "Try again"
+  },
+  "nav": {
+    "submitComplaint": "Submit Complaint",
+    "trackTicket": "Track Ticket",
+    "managerLogin": "Manager Login"
+  },
+  "languages": {
+    "ar": "العربية",
+    "en": "English",
+    "id": "Indonesia"
+  },
+  "locations": {
+    "welcomeTitle": "Welcome to Rakeen Hospitality Center 11",
+    "title": "Select Your Location",
+    "subtitle": "Choose the area where you are staying",
+    "makkah": "Makkah Accommodation",
+    "arafat": "Arafat",
+    "mina": "Mina"
+  },
+  "locationDetails": {
+    "title": "Location Details",
+    "subtitle": "Enter the details of your accommodation",
+    "residenceName": "Residence / Building Name",
+    "residenceNamePlaceholder": "e.g. Al-Firdaus Building",
+    "floor": "Floor / Level",
+    "floorPlaceholder": "e.g. 3rd Floor",
+    "cluster": "Cluster Name",
+    "clusterPlaceholder": "e.g. Cluster A",
+    "tentNumber": "Tent Number",
+    "tentNumberPlaceholder": "e.g. 25",
+    "tentCluster": "Cluster Name",
+    "tentClusterPlaceholder": "e.g. Cluster B"
+  },
+  "categories": {
+    "title": "Complaint Type",
+    "subtitle": "Select the type of issue you are facing",
+    "room": "Room",
+    "elevator": "Elevator",
+    "overcrowding_room": "Overcrowding in Room",
+    "tent": "Tent",
+    "overcrowding_tent": "Overcrowding in Tent",
+    "bathrooms": "Bathrooms",
+    "electrical_fault": "Electrical Fault",
+    "ac_fault": "AC Fault",
+    "missing_bedding": "Missing Mattress or Pillow",
+    "worker_shortage": "Shortage of Workers",
+    "meal_delay": "Meal Delay",
+    "no_cold_drinks": "No Cold Drinks",
+    "no_water": "No Drinking Water",
+    "lost_nusuk_card": "Lost Nusuk Card",
+    "missing_nusuk_card": "Missing Nusuk Card",
+    "other": "Other"
+  },
+  "pilgrimInfo": {
+    "title": "Your Information",
+    "subtitle": "Pilgrim name is required",
+    "name": "Pilgrim Name",
+    "nameRequired": "Please enter the pilgrim's name",
+    "namePlaceholder": "Your full name",
+    "notesLabel": "Describe Your Issue",
+    "notesCaseLabel": "Describe the Case",
+    "notesPlaceholder": "Please describe your issue in detail...",
+    "notesRequired": "Please describe your issue when selecting \"Other\"",
+    "photoLabel": "Attach Photo (Optional)",
+    "photoButton": "Capture / Upload Photo",
+    "photoUploading": "Uploading photo...",
+    "photoError": "Failed to upload photo, please try again"
+  },
+  "submission": {
+    "title": "Confirm Complaint",
+    "subtitle": "Review your complaint details before submitting",
+    "successTitle": "Complaint Received",
+    "successSubtitle": "Thank you. Your complaint will be handled as soon as possible.",
+    "referenceNumber": "Reference Number",
+    "saveReference": "Save this number to track your complaint",
+    "trackNow": "Track My Complaint"
+  },
+  "track": {
+    "title": "Track Your Complaint",
+    "subtitle": "Enter your reference number to check the status",
+    "referenceLabel": "Reference Number",
+    "referencePlaceholder": "e.g. M-1234",
+    "searchButton": "Search",
+    "notFound": "No complaint found with this reference number",
+    "statusLabel": "Status",
+    "locationLabel": "Location",
+    "categoryLabel": "Category",
+    "submittedLabel": "Submitted On",
+    "confirmResolution": "Confirm Resolution",
+    "confirmResolutionWarning": "Once confirmed, this action cannot be undone.",
+    "confirmButton": "Yes, my issue is resolved",
+    "closedMessage": "Complaint closed. Thank you."
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "resolved_pending_confirmation": "Resolved — Awaiting Your Confirmation",
+    "closed": "Closed"
+  },
+  "dashboard": {
+    "title": "Complaint Management Dashboard",
+    "allTickets": "All Tickets",
+    "filterByStatus": "Filter by Status",
+    "filterByLocation": "Filter by Location",
+    "filterByCategory": "Filter by Category",
+    "ticketDetails": "Ticket Details",
+    "actionTeam": "Responsible Action Team",
+    "updateStatus": "Update Status",
+    "addComment": "Add Comment",
+    "commentPlaceholder": "Write a comment...",
+    "history": "Change History",
+    "noTickets": "No tickets found",
+    "logout": "Log Out",
+    "settings": "Settings"
+  },
+  "auth": {
+    "loginTitle": "Manager Login",
+    "loginSubtitle": "Enter your credentials",
+    "email": "Two-part Name",
+    "emailPlaceholder": "e.g. Abdullah Fatani",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "loginButton": "Log In",
+    "loginError": "Name or password is incorrect",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "newPasswordMin": "Password must be at least 8 characters",
+    "confirmPassword": "Confirm New Password",
+    "passwordMismatch": "Passwords do not match",
+    "passwordChanged": "Password changed successfully"
+  },
+  "ContactsAndHotels": {
+    "managersTitle": "Rakeen 11 Team Contacts",
+    "hotelsTitle": "Rakeen 11 Affiliated Hotels",
+    "clickHere": "Click here",
+    "phone": "Phone",
+    "area": "Area",
+    "managers": [
+      { "name": "Abdullah Farouq Fatani", "role": "Head of Office", "phone": "0541333608" },
+      { "name": "Basim Osamah Salamatallah", "role": "VP of Holy Sites Services", "phone": "0566644177" },
+      { "name": "Faiq Farouq Fatani", "role": "VP of Makkah Services", "phone": "0504504150" },
+      { "name": "Abdulaziz Abdullah Al-Zahrani", "role": "Mina Camp Housing & Preparation Specialist", "phone": "0562334777" },
+      { "name": "Hassan Farouq Fatani", "role": "Arafat Camp Housing & Preparation Specialist", "phone": "0555519765" },
+      { "name": "Wissal Farouq Fatani", "role": "Reception & Makkah Housing Specialist", "phone": "0561177288" },
+      { "name": "Alaa Nakhal", "role": "Transport Specialist", "phone": "0553653651" },
+      { "name": "Amani Felfelan", "role": "Passports Specialist", "phone": "0541013555" },
+      { "name": "Azza Mumena", "role": "Central Support & Tawaf Services Specialist", "phone": "0558806553" },
+      { "name": "Khaled Mahmoud Sulaimani", "role": "Technical Engineer", "phone": "0536633315" },
+      { "name": "Rawad Ibrahim Khayyat", "role": "Customer Service Agent", "phone": "0544165774" }
+    ],
+    "hotelGroups": [
+      {
+        "area": "Al-Tayseer Area",
+        "hotels": [
+          { "name": "Wahdat Al-Khayr Hotel", "mapUrl": "https://maps.app.goo.gl/PWYxxgL5HfvdgHcF6?g_st=ic" }
+        ]
+      },
+      {
+        "area": "Al-Misfalah Area",
+        "hotels": [
+          { "name": "Maysan Al-Zumurrud Hotel Company", "mapUrl": "https://maps.google.com/?q=21.401695,39.818344" },
+          { "name": "Maysan Al-Masi Hotel Company", "mapUrl": "https://maps.google.com/?q=21.401758,39.818573" },
+          { "name": "Qasr Su'ad Hotel Establishment", "mapUrl": "https://maps.google.com/?q=21.401897,39.818069" }
+        ]
+      },
+      {
+        "area": "Al-Rawdah Area",
+        "hotels": [
+          { "name": "Zahrat Al-Sa'd Hotel", "mapUrl": "https://maps.google.com/?q=21.432077,39.848522" },
+          { "name": "Al-Masah Al-Rawdah", "mapUrl": "https://maps.google.com/?q=21.431889,39.848465" }
+        ]
+      },
+      {
+        "area": "Al-Ghassalah Area",
+        "hotels": [
+          { "name": "Waqf Yaqub Bek Al-Qoqandi 1", "mapUrl": "https://maps.app.goo.gl/2wzqRtNnoxxyrzBg7?g_st=iw" },
+          { "name": "Waqf Yaqub Bek Al-Qoqandi 2", "mapUrl": "https://maps.google.com/?q=21.431553,39.861954" }
+        ]
+      }
+    ]
+  }
+}

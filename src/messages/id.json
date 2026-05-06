@@ -1,0 +1,198 @@
+{
+  "common": {
+    "appName": "Rakeen",
+    "appNameEn": "Rakeen",
+    "loading": "Memuat...",
+    "submit": "Kirim",
+    "cancel": "Batal",
+    "back": "Kembali",
+    "next": "Lanjut",
+    "close": "Tutup",
+    "save": "Simpan",
+    "required": "Wajib diisi",
+    "optional": "Opsional",
+    "error": "Terjadi kesalahan",
+    "tryAgain": "Coba lagi"
+  },
+  "nav": {
+    "submitComplaint": "Ajukan Pengaduan",
+    "trackTicket": "Lacak Pengaduan",
+    "managerLogin": "Login Manajer"
+  },
+  "languages": {
+    "ar": "العربية",
+    "en": "English",
+    "id": "Indonesia"
+  },
+  "locations": {
+    "welcomeTitle": "Selamat datang di Pusat Perhotelan Rakeen 11",
+    "title": "Pilih Lokasi Anda",
+    "subtitle": "Pilih area tempat Anda menginap",
+    "makkah": "Akomodasi Mekah",
+    "arafat": "Arafah",
+    "mina": "Mina"
+  },
+  "locationDetails": {
+    "title": "Detail Lokasi",
+    "subtitle": "Masukkan detail tempat Anda menginap",
+    "residenceName": "Nama Gedung / Penginapan",
+    "residenceNamePlaceholder": "cth. Gedung Al-Firdaus",
+    "floor": "Lantai / Tingkat",
+    "floorPlaceholder": "cth. Lantai 3",
+    "cluster": "Nama Klaster",
+    "clusterPlaceholder": "cth. Klaster A",
+    "tentNumber": "Nomor Tenda",
+    "tentNumberPlaceholder": "cth. 25",
+    "tentCluster": "Nama Klaster",
+    "tentClusterPlaceholder": "cth. Klaster B"
+  },
+  "categories": {
+    "title": "Jenis Pengaduan",
+    "subtitle": "Pilih jenis masalah yang Anda hadapi",
+    "room": "Kamar",
+    "elevator": "Lift",
+    "overcrowding_room": "Kepadatan di Kamar",
+    "tent": "Tenda",
+    "overcrowding_tent": "Kepadatan di Tenda",
+    "bathrooms": "Kamar Mandi",
+    "electrical_fault": "Gangguan Listrik",
+    "ac_fault": "Gangguan AC",
+    "missing_bedding": "Kekurangan Kasur atau Bantal",
+    "worker_shortage": "Kekurangan Tenaga Kerja",
+    "meal_delay": "Keterlambatan Makanan",
+    "no_cold_drinks": "Tidak Ada Minuman Dingin",
+    "no_water": "Tidak Ada Air Minum",
+    "lost_nusuk_card": "Kartu Nusuk Hilang",
+    "missing_nusuk_card": "Kartu Nusuk Tidak Ada",
+    "other": "Lainnya"
+  },
+  "pilgrimInfo": {
+    "title": "Informasi Anda",
+    "subtitle": "Nama jamaah haji wajib diisi",
+    "name": "Nama Jamaah",
+    "nameRequired": "Harap masukkan nama jamaah haji",
+    "namePlaceholder": "Nama lengkap Anda",
+    "notesLabel": "Jelaskan Masalah Anda",
+    "notesCaseLabel": "Jelaskan Kasusnya",
+    "notesPlaceholder": "Tolong jelaskan masalah Anda secara detail...",
+    "notesRequired": "Harap jelaskan masalah Anda saat memilih \"Lainnya\"",
+    "photoLabel": "Lampirkan Foto (Opsional)",
+    "photoButton": "Ambil / Unggah Foto",
+    "photoUploading": "Mengunggah foto...",
+    "photoError": "Gagal mengunggah foto, coba lagi"
+  },
+  "submission": {
+    "title": "Konfirmasi Pengaduan",
+    "subtitle": "Tinjau detail pengaduan Anda sebelum mengirim",
+    "successTitle": "Pengaduan Diterima",
+    "successSubtitle": "Terima kasih. Pengaduan Anda akan segera ditangani.",
+    "referenceNumber": "Nomor Referensi",
+    "saveReference": "Simpan nomor ini untuk melacak pengaduan Anda",
+    "trackNow": "Lacak Pengaduan Saya"
+  },
+  "track": {
+    "title": "Lacak Pengaduan Anda",
+    "subtitle": "Masukkan nomor referensi untuk melihat status",
+    "referenceLabel": "Nomor Referensi",
+    "referencePlaceholder": "cth. M-1234",
+    "searchButton": "Cari",
+    "notFound": "Tidak ditemukan pengaduan dengan nomor ini",
+    "statusLabel": "Status",
+    "locationLabel": "Lokasi",
+    "categoryLabel": "Kategori",
+    "submittedLabel": "Tanggal Pengajuan",
+    "confirmResolution": "Konfirmasi Penyelesaian",
+    "confirmResolutionWarning": "Setelah dikonfirmasi, tindakan ini tidak dapat dibatalkan.",
+    "confirmButton": "Ya, masalah saya telah diselesaikan",
+    "closedMessage": "Pengaduan ditutup. Terima kasih."
+  },
+  "status": {
+    "open": "Terbuka",
+    "in_progress": "Sedang Diproses",
+    "resolved_pending_confirmation": "Diselesaikan — Menunggu Konfirmasi Anda",
+    "closed": "Ditutup"
+  },
+  "dashboard": {
+    "title": "Dasbor Manajemen Pengaduan",
+    "allTickets": "Semua Tiket",
+    "filterByStatus": "Filter berdasarkan Status",
+    "filterByLocation": "Filter berdasarkan Lokasi",
+    "filterByCategory": "Filter berdasarkan Kategori",
+    "ticketDetails": "Detail Tiket",
+    "actionTeam": "Tim Penanggung Jawab",
+    "updateStatus": "Perbarui Status",
+    "addComment": "Tambah Komentar",
+    "commentPlaceholder": "Tulis komentar...",
+    "history": "Riwayat Perubahan",
+    "noTickets": "Tidak ada tiket",
+    "logout": "Keluar",
+    "settings": "Pengaturan"
+  },
+  "auth": {
+    "loginTitle": "Login Manajer",
+    "loginSubtitle": "Masukkan kredensial Anda",
+    "email": "Nama Dua Kata",
+    "emailPlaceholder": "mis. Abdullah Fatani",
+    "password": "Kata Sandi",
+    "passwordPlaceholder": "••••••••",
+    "loginButton": "Masuk",
+    "loginError": "Nama atau kata sandi tidak valid",
+    "changePassword": "Ubah Kata Sandi",
+    "currentPassword": "Kata Sandi Saat Ini",
+    "newPassword": "Kata Sandi Baru",
+    "newPasswordMin": "Kata sandi harus minimal 8 karakter",
+    "confirmPassword": "Konfirmasi Kata Sandi Baru",
+    "passwordMismatch": "Kata sandi tidak cocok",
+    "passwordChanged": "Kata sandi berhasil diubah"
+  },
+  "ContactsAndHotels": {
+    "managersTitle": "Kontak Tim Rakeen 11",
+    "hotelsTitle": "Hotel Afiliasi Rakeen 11",
+    "clickHere": "Klik di sini",
+    "phone": "Telepon",
+    "area": "Area",
+    "managers": [
+      { "name": "Abdullah Farouq Fatani", "role": "Kepala Kantor", "phone": "0541333608" },
+      { "name": "Basim Osamah Salamatallah", "role": "Wakil Presiden Layanan Mashair", "phone": "0566644177" },
+      { "name": "Faiq Farouq Fatani", "role": "Wakil Presiden Layanan Makkah", "phone": "0504504150" },
+      { "name": "Abdulaziz Abdullah Al-Zahrani", "role": "Spesialis Perumahan & Persiapan Kamp Mina", "phone": "0562334777" },
+      { "name": "Hassan Farouq Fatani", "role": "Spesialis Perumahan & Persiapan Kamp Arafah", "phone": "0555519765" },
+      { "name": "Wissal Farouq Fatani", "role": "Spesialis Resepsi & Perumahan Makkah", "phone": "0561177288" },
+      { "name": "Alaa Nakhal", "role": "Spesialis Transportasi", "phone": "0553653651" },
+      { "name": "Amani Felfelan", "role": "Spesialis Paspor", "phone": "0541013555" },
+      { "name": "Azza Mumena", "role": "Spesialis Layanan Dukungan Pusat & Tawaf", "phone": "0558806553" },
+      { "name": "Khaled Mahmoud Sulaimani", "role": "Insinyur Teknis", "phone": "0536633315" },
+      { "name": "Rawad Ibrahim Khayyat", "role": "Agen Layanan Pelanggan", "phone": "0544165774" }
+    ],
+    "hotelGroups": [
+      {
+        "area": "Area Al-Tayseer",
+        "hotels": [
+          { "name": "Wahdat Al-Khayr Hotel", "mapUrl": "https://maps.app.goo.gl/PWYxxgL5HfvdgHcF6?g_st=ic" }
+        ]
+      },
+      {
+        "area": "Area Al-Misfalah",
+        "hotels": [
+          { "name": "Maysan Al-Zumurrud Hotel Company", "mapUrl": "https://maps.google.com/?q=21.401695,39.818344" },
+          { "name": "Maysan Al-Masi Hotel Company", "mapUrl": "https://maps.google.com/?q=21.401758,39.818573" },
+          { "name": "Qasr Su'ad Hotel Establishment", "mapUrl": "https://maps.google.com/?q=21.401897,39.818069" }
+        ]
+      },
+      {
+        "area": "Area Al-Rawdah",
+        "hotels": [
+          { "name": "Zahrat Al-Sa'd Hotel", "mapUrl": "https://maps.google.com/?q=21.432077,39.848522" },
+          { "name": "Al-Masah Al-Rawdah", "mapUrl": "https://maps.google.com/?q=21.431889,39.848465" }
+        ]
+      },
+      {
+        "area": "Area Al-Ghassalah",
+        "hotels": [
+          { "name": "Waqf Yaqub Bek Al-Qoqandi 1", "mapUrl": "https://maps.app.goo.gl/2wzqRtNnoxxyrzBg7?g_st=iw" },
+          { "name": "Waqf Yaqub Bek Al-Qoqandi 2", "mapUrl": "https://maps.google.com/?q=21.431553,39.861954" }
+        ]
+      }
+    ]
+  }
+}
