@@ -241,17 +241,30 @@ export async function sendTicketNotification(
 
   const resend = new Resend(apiKey);
 
-  try {
-    const { error } = await resend.emails.send({ from, to: toAddresses, subject, html });
-    if (error) {
-      console.error("[email] Resend API error:", error);
-    } else {
+  const MAX_ATTEMPTS = 3;
+  const RETRY_DELAY_MS = 1000;
+
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    try {
+      const { error } = await resend.emails.send({ from, to: toAddresses, subject, html });
+      if (error) {
+        // Resend returned an API-level error (e.g. invalid address, domain not verified).
+        // These are not transient — no point retrying.
+        console.error(`[email] Resend API error (attempt ${attempt}/${MAX_ATTEMPTS}):`, error);
+        break;
+      }
       const logTarget = isTestMode
         ? `TEST → ${TEST_EMAIL} (originally: ${recipients.join(", ")})`
         : recipients.join(", ");
       console.log(`[email] Sent for ${details.referenceNo} → [${logTarget}]`);
+      break; // success — exit retry loop
+    } catch (err) {
+      console.error(`[email] Network/fetch error (attempt ${attempt}/${MAX_ATTEMPTS}):`, err);
+      if (attempt < MAX_ATTEMPTS) {
+        await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS));
+      } else {
+        console.error(`[email] All ${MAX_ATTEMPTS} attempts failed for ${details.referenceNo}. Giving up.`);
+      }
     }
-  } catch (err) {
-    console.error("[email] Unexpected error sending notifications:", err);
   }
 }
