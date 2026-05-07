@@ -36,7 +36,7 @@ export default async function Header({ showLanguageSwitcher = true }: HeaderProp
 
         {/* Nav + Language */}
         <div className="flex items-center gap-3">
-          <nav className="hidden sm:flex items-center gap-3" aria-label="Main navigation">
+          <nav className="flex items-center gap-3" aria-label="Main navigation">
             <Link
               href={`/${locale}/track`}
               className="text-white/90 hover:text-white text-sm font-medium transition-colors"

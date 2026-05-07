@@ -38,7 +38,7 @@ export default function ContactsAndHotels() {
         <div className={headerCls}>
           <h3 className={titleCls}>{t("managersTitle")}</h3>
         </div>
-        <div className="overflow-y-auto max-h-80 md:max-h-96 divide-y divide-gray-50 overscroll-contain">
+        <div className="overflow-y-auto max-h-80 md:max-h-96 divide-y divide-gray-50 overscroll-auto">
           {managers.map((m, i) => (
             <div key={i} className="flex items-center justify-between gap-3 px-4 py-3 md:py-2.5">
               <div className="min-w-0 flex-1">
@@ -62,7 +62,7 @@ export default function ContactsAndHotels() {
         <div className={headerCls}>
           <h3 className={titleCls}>{t("hotelsTitle")}</h3>
         </div>
-        <div className="overflow-y-auto max-h-80 md:max-h-96 px-4 py-3 space-y-4 md:space-y-5 overscroll-contain">
+        <div className="overflow-y-auto max-h-80 md:max-h-96 px-4 py-3 space-y-4 md:space-y-5 overscroll-auto">
           {hotelGroups.map((group, gi) => (
             <div key={gi}>
               <p className="text-xs font-bold text-[#987C3E] uppercase tracking-wide mb-2">
