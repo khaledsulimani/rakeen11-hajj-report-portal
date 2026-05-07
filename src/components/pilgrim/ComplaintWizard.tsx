@@ -7,6 +7,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/client";
 import { createTicket } from "@/lib/actions/create-ticket";
+import imageCompression from "browser-image-compression";
 import ContactsAndHotels from "./ContactsAndHotels";
 import type { Category, Location } from "@/lib/types";
 
@@ -229,12 +230,17 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
         setImageUploading(true);
         setImageError("");
         try {
+          const compressed = await imageCompression(imageFile, {
+            maxSizeMB: 1,
+            maxWidthOrHeight: 1920,
+            useWebWorker: true,
+          });
           const supabase = createClient();
           const ext = imageFile.name.split(".").pop() ?? "jpg";
           const fileName = `${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
           const { data: uploadData, error: uploadError } = await supabase.storage
             .from("ticket-images")
-            .upload(fileName, imageFile, { upsert: false });
+            .upload(fileName, compressed, { upsert: false });
           if (uploadError) throw uploadError;
           const { data: urlData } = supabase.storage
             .from("ticket-images")
