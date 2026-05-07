@@ -27,6 +27,16 @@ function normaliseArabic(s: string): string {
 }
 
 /**
+ * Fix known names that users type with an extra space but the DB stores joined.
+ * Applied BEFORE normalisation so the normalised comparison finds a match.
+ */
+function fixKnownNameVariants(name: string): string {
+  return name
+    .replace(/عبد\s+الله\s+فطاني/g, "عبدالله فطاني")
+    .replace(/عبد\s+العزيز\s+الزهراني/g, "عبدالعزيز الزهراني");
+}
+
+/**
  * Manager login:
  *  1. Use the service-role admin client to bypass RLS and look up the manager.
  *  2. Fetch the linked Auth email via the admin REST API.
@@ -43,7 +53,7 @@ export async function login(
   }
 
   const rawName = parsed.data.name;
-  const normName = normaliseArabic(rawName);
+  const normName = normaliseArabic(fixKnownNameVariants(rawName));
   console.log(`[login] Incoming name: "${rawName}" → normalised: "${normName}"`);
 
   // ── Build service-role admin client (bypasses RLS) ──────────────────────
