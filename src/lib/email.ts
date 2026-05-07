@@ -233,7 +233,7 @@ export async function sendTicketNotification(
     : "";
 
   const from =
-    process.env.RESEND_FROM_EMAIL ?? "ركين 11 <noreply@resend.dev>";
+    process.env.RESEND_FROM_EMAIL ?? "ركين 11 <noreply@rakeen11.com>";
   const subject = isTestMode
     ? `[TEST] [ركين 11] شكوى جديدة — ${details.referenceNo} · ${details.categoryName}`
     : `[ركين 11] شكوى جديدة — ${details.referenceNo} · ${details.categoryName}`;
