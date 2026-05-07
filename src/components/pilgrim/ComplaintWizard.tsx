@@ -341,7 +341,7 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
   // ── STEP 2: Location details ─────────────────────────────────
   if (step === "details") {
     const inputCls =
-      "w-full px-3 py-2.5 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#987C3E] focus:ring-1 focus:ring-[#987C3E] bg-white transition";
+      "w-full px-3 py-2.5 border border-gray-300 rounded-xl text-base focus:outline-none focus:border-[#987C3E] focus:ring-1 focus:ring-[#987C3E] bg-white transition";
     const labelCls = "block text-sm font-medium text-gray-700 mb-1";
     const errorCls = "text-red-500 text-xs mt-1";
 
@@ -497,9 +497,9 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
   // ── STEP 4: Pilgrim info + submit ────────────────────────────
   if (step === "info") {
     const inputCls =
-      "w-full px-3 py-2.5 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#987C3E] focus:ring-1 focus:ring-[#987C3E] bg-white transition";
+      "w-full px-3 py-2.5 border border-gray-300 rounded-xl text-base focus:outline-none focus:border-[#987C3E] focus:ring-1 focus:ring-[#987C3E] bg-white transition";
     const inputErrCls =
-      "w-full px-3 py-2.5 border border-red-400 rounded-xl text-sm focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 bg-white transition";
+      "w-full px-3 py-2.5 border border-red-400 rounded-xl text-base focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 bg-white transition";
     const labelCls = "block text-sm font-medium text-gray-700 mb-1";
 
     const isOther = selectedCategory?.slug === "other";

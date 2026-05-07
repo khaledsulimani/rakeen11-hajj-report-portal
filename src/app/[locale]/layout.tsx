@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   title: "Rakeen | ركين — بوابة شكاوي الحجاج",
   description:
     "تقديم ومتابعة شكاوي الحجاج — Hajj Pilgrim Complaint Portal — Portal Pengaduan Jamaah Haji",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 };
 
 export default async function LocaleLayout({
