@@ -64,11 +64,11 @@ export default async function DashboardShell({
 
           {/* Manager info */}
           {manager && (
-            <div className="hidden sm:flex flex-col items-end text-right leading-tight">
-              <span className="text-white text-sm font-semibold">
+            <div className="flex flex-col items-end text-right leading-tight min-w-0">
+              <span className="text-white text-xs sm:text-sm font-semibold truncate max-w-[120px] sm:max-w-none">
                 {manager.full_name}
               </span>
-              <span className="text-white/60 text-xs">{manager.role_title}</span>
+              <span className="text-white/60 text-[10px] sm:text-xs truncate max-w-[120px] sm:max-w-none">{manager.role_title}</span>
             </div>
           )}
 
