@@ -7,6 +7,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/client";
 import { createTicket } from "@/lib/actions/create-ticket";
+import { MAKKAH_CLUSTERS, MAKKAH_FLOORS } from "@/lib/schemas";
 import imageCompression from "browser-image-compression";
 import ContactsAndHotels from "./ContactsAndHotels";
 import type { Category, Location } from "@/lib/types";
@@ -128,6 +129,7 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
   const makkahForm = useForm<MakkahForm>({
     resolver: zodResolver(makkahDetailsForm),
     mode: "onSubmit",
+    defaultValues: { residence_name: "", floor: "", cluster: "" },
   });
 
   // Tent details form
@@ -345,6 +347,20 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
     const labelCls = "block text-sm font-medium text-gray-700 mb-1";
     const errorCls = "text-red-500 text-xs mt-1";
 
+    // Hotel options — reuse the existing ContactsAndHotels data from translations
+    const hotelGroups = t.raw("ContactsAndHotels.hotelGroups") as {
+      area: string;
+      hotels: { name: string; mapUrl: string }[];
+    }[];
+    const hotelNames = hotelGroups.flatMap((g) => g.hotels.map((h) => h.name));
+
+    // Localised floor labels (stored value is always the numeric string "1"–"15")
+    function floorLabel(n: string) {
+      if (locale === "ar") return `الطابق ${n}`;
+      if (locale === "id") return `Lantai ${n}`;
+      return `Floor ${n}`;
+    }
+
     return (
       <div className="step-enter py-8 px-4 max-w-lg mx-auto">
         {ProgressBar}
@@ -371,39 +387,63 @@ export default function ComplaintWizard({ locations, categories }: WizardProps) 
               }}
               className="space-y-4"
             >
+              {/* Hotel name — select from predefined list */}
               <div>
                 <label className={labelCls}>{t("locationDetails.residenceName")} *</label>
-                <input
+                <select
                   {...makkahForm.register("residence_name")}
-                  placeholder={t("locationDetails.residenceNamePlaceholder")}
                   className={inputCls}
-                />
+                >
+                  <option value="" disabled>{t("locationDetails.selectHotel")}</option>
+                  {hotelNames.map((hotelName) => (
+                    <option key={hotelName} value={hotelName}>
+                      {hotelName}
+                    </option>
+                  ))}
+                </select>
                 {makkahForm.formState.errors.residence_name && (
                   <p className={errorCls}>{t("common.required")}</p>
                 )}
               </div>
+
+              {/* Floor — select 1–15 */}
               <div>
                 <label className={labelCls}>{t("locationDetails.floor")} *</label>
-                <input
+                <select
                   {...makkahForm.register("floor")}
-                  placeholder={t("locationDetails.floorPlaceholder")}
                   className={inputCls}
-                />
+                >
+                  <option value="" disabled>{t("locationDetails.selectFloor")}</option>
+                  {MAKKAH_FLOORS.map((n) => (
+                    <option key={n} value={n}>
+                      {floorLabel(n)}
+                    </option>
+                  ))}
+                </select>
                 {makkahForm.formState.errors.floor && (
                   <p className={errorCls}>{t("common.required")}</p>
                 )}
               </div>
+
+              {/* Cluster — select from predefined codes */}
               <div>
                 <label className={labelCls}>{t("locationDetails.cluster")} *</label>
-                <input
+                <select
                   {...makkahForm.register("cluster")}
-                  placeholder={t("locationDetails.clusterPlaceholder")}
                   className={inputCls}
-                />
+                >
+                  <option value="" disabled>{t("locationDetails.selectCluster")}</option>
+                  {MAKKAH_CLUSTERS.map((code) => (
+                    <option key={code} value={code}>
+                      {code}
+                    </option>
+                  ))}
+                </select>
                 {makkahForm.formState.errors.cluster && (
                   <p className={errorCls}>{t("common.required")}</p>
                 )}
               </div>
+
               <button
                 type="submit"
                 className="w-full bg-[#987C3E] hover:bg-[#7a6330] text-white font-semibold py-3 rounded-xl transition-colors"

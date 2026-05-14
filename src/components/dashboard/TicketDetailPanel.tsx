@@ -4,6 +4,7 @@ import { useState, useTransition, useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { updateTicketStatus } from "@/lib/actions/manager";
 import { getActionTeam } from "@/lib/team";
+import { getHotelDisplayName } from "@/lib/schemas";
 import type { TicketWithRelations, TicketHistoryWithManager, TicketStatus, MakkahDetails, TentDetails } from "@/lib/types";
 
 interface TicketDetailPanelProps {
@@ -71,7 +72,7 @@ export default function TicketDetailPanel({
             <span className="text-gray-400 w-24 shrink-0">
               {locale === "ar" ? "المبنى" : locale === "id" ? "Gedung" : "Building"}
             </span>
-            <span className="font-medium">{d.residence_name}</span>
+            <span className="font-medium">{getHotelDisplayName(d.residence_name, locale)}</span>
           </div>
           <div className="flex gap-2">
             <span className="text-gray-400 w-24 shrink-0">
